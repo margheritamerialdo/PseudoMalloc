@@ -1,0 +1,7 @@
+# Build artifacts
+*.o
+progetto SO/test
+progetto SO/test1
+progetto SO/test_p
+progetto SO/my_program
+.DS_Store
